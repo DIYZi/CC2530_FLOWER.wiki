@@ -1,7 +1,7 @@
 # Zigbee датчик влажности почвы
 
 <div align="center">
-<img src="https://github.com/DIYZi/test/blob/main/images/CC2530_FLOWER.jpg"/>
+<img src="https://github.com/DIYZi/CC2530_FLOWER/blob/main/images/CC2530_FLOWER.jpg"/>
 <br><br>
 </div>
 
@@ -13,7 +13,7 @@
 Спустя 3 года на базе проекта V0.0 родился сильно переработанный проект для Arduino, и дали ему имя [***Capacitive Soil Moisture Sensor V1.0***](https://github.com/Arduinolibrary/DFRobot_Capacitive_Soil_Moisture_Sensor).
 
 <div align="center">
-<img src="https://github.com/DIYZi/test/blob/main/images/CC2530_FLOWER_OLD.jpg"/>
+<img src="https://github.com/DIYZi/CC2530_FLOWER/blob/main/images/CC2530_FLOWER_OLD.jpg"/>
 <br><br>
 </div>
 
@@ -22,14 +22,14 @@
 Далее в 2020 году китайский сенсор попал в руки российскому разработчику **Jager** и на его основе он сделан проект платы [***Zigbee датчика влажности почвы V1***](https://modkam.ru/2020/08/03/sensor-vlazhnosti-pochvy-zigbee/), следом почти сразу появилась переработанная им же [***V2 версия***](https://github.com/diyruz/flower). Прошивку для этого датчика написал [***@Anonymas***](https://t.me/anonymass) с открытым исходным кодом. Главное достоинство этого датчика стало то, что он был беспроводным и работал от двух батареек ААА.
 
 <div align="center">
-<img src="https://github.com/DIYZi/test/blob/main/images/CC2530_FLOWER_V1.jpg"/>
+<img src="https://github.com/DIYZi/CC2530_FLOWER/blob/main/images/CC2530_FLOWER_V1.jpg"/>
 <br><br>
 </div>
 
 В начале 2021 года **Jager** представил обновленный проект [***Zigbee датчика влажности почвы V3***](https://modkam.ru/2021/02/21/sensor-vlazhnosti-pochvy-zigbee-versija-3/), к сожалению, с запретом коммерческого использования! Минимальный заказ плат в сборе из Китая составлял 10 плат, и если пользователь проекта хотел себе сделать 1-3-5 датчиков, остальные он даже продать не имел права! Но разработчик вправе накладывать любые ограничения на свои проекты, это его творение.
 
 <div align="center">
-<img src="https://github.com/DIYZi/test/blob/main/images/CC2530_FLOWER_V3.jpg"/>
+<img src="https://github.com/DIYZi/CC2530_FLOWER/blob/main/images/CC2530_FLOWER_V3.jpg"/>
 <br><br>
 </div>
 
@@ -40,14 +40,14 @@
 Изначально все проекты страдали одной общей детской болячкой. Емкостные электроды всегда располагались на поверхности печатной платы под паяльной маской и буквально от малейшего повреждения маски лак покрытия облазил с последующим разрушением медных дорожек! На фото ниже наглядно показан результат коррозии.  
 
 <div align="center">
-<img src="https://github.com/DIYZi/test/blob/main/images/CC2530_FLOWER_BAG.jpg"/>
+<img src="https://github.com/DIYZi/CC2530_FLOWER/blob/main/images/CC2530_FLOWER_BAG.jpg"/>
 <br><br>
 </div>
 
 Решение было найдено достаточно быстро, и другие разработчики стали изготавливать плату датчика не 2х-слойной, а 4х-слойной. Соответственно, электроды, находясь внутри между слоев платы, не подвержены электрической коррозии.
 
 <div align="center">
-<img src="https://github.com/DIYZi/test/blob/main/images/CC2530_FLOWER_4S.jpg"/>
+<img src="https://github.com/DIYZi/CC2530_FLOWER/blob/main/images/CC2530_FLOWER_4S.jpg"/>
 <br><br>
 </div>
 
@@ -56,7 +56,7 @@
 Так как проект V3 от **Jager** закрыт для коммерции, и хотелось, чтобы датчик не облазил через 6-12 мес. использования - я просто сделал свой релиз платы. Насколько хорошо у меня получилось, судить Вам.
 
 <div align="center">
-<img src="https://github.com/DIYZi/test/blob/main/images/CC2530_FLOWER_PCB.jpg"/>
+<img src="https://github.com/DIYZi/CC2530_FLOWER/blob/main/images/CC2530_FLOWER_PCB.jpg"/>
 <br>
 внешний вид моего релиза датчика и послойный разрез, на котором видно, что электроды теперь внутри платы
 <br><br>
@@ -69,9 +69,9 @@
 За исправление этой прошивки взялся известный разработчик-программист [***EfektaLab***](https://t.me/EfektaLab). К сожалению, старую прошивку исправить не получилось и он написал новую именно под проект [***DIYRuZ Flower***](https://github.com/smartboxchannel/Plant-Watering-Sensor-Zigbee/tree/main/DIYRUZ%20FLOWER_ALTERNATIVE_FIRMWARE) с большим функционалом и экономичностью потребления питания!
 
 <div align="center">
-<img src="https://github.com/DIYZi/test/blob/main/images/CC2530_FLOWER_POWER1.jpg"/>
+<img src="https://github.com/DIYZi/CC2530_FLOWER/blob/main/images/CC2530_FLOWER_POWER1.jpg"/>
 <br>
-<img src="https://github.com/DIYZi/test/blob/main/images/CC2530_FLOWER_POWER2.jpg"/>
+<img src="https://github.com/DIYZi/CC2530_FLOWER/blob/main/images/CC2530_FLOWER_POWER2.jpg"/>
 <br><br>
 </div>
 
@@ -102,19 +102,19 @@
 * [***SPRUT HUB***](https://wiki.spruthub.ru/)
 
 <div align="center">
-<img src="https://github.com/DIYZi/test/blob/main/images/CC2530_FLOWER_Z2M1.jpg"/>
+<img src="https://github.com/DIYZi/CC2530_FLOWER/blob/main/images/CC2530_FLOWER_Z2M1.jpg"/>
 <br>
-<img src="https://github.com/DIYZi/test/blob/main/images/CC2530_FLOWER_Z2M2.jpg"/>
+<img src="https://github.com/DIYZi/CC2530_FLOWER/blob/main/images/CC2530_FLOWER_Z2M2.jpg"/>
 <br>
-<img src="https://github.com/DIYZi/test/blob/main/images/CC2530_FLOWER_Z2M3.jpg"/>
+<img src="https://github.com/DIYZi/CC2530_FLOWER/blob/main/images/CC2530_FLOWER_Z2M3.jpg"/>
 <br>
-<img src="https://github.com/DIYZi/test/blob/main/images/CC2530_FLOWER_Z2M4.jpg"/>
+<img src="https://github.com/DIYZi/CC2530_FLOWER/blob/main/images/CC2530_FLOWER_Z2M4.jpg"/>
 <br>
-<img src="https://github.com/DIYZi/test/blob/main/images/CC2530_FLOWER_ZHA_HOMED.jpg"/>
+<img src="https://github.com/DIYZi/CC2530_FLOWER/blob/main/images/CC2530_FLOWER_ZHA_HOMED.jpg"/>
 <br>
-<img src="https://github.com/DIYZi/test/blob/main/images/CC2530_FLOWER_SLS.jpg"/>
+<img src="https://github.com/DIYZi/CC2530_FLOWER/blob/main/images/CC2530_FLOWER_SLS.jpg"/>
 <br>
-<img src="https://github.com/DIYZi/test/blob/main/images/CC2530_FLOWER_SPRUT.jpg"/>
+<img src="https://github.com/DIYZi/CC2530_FLOWER/blob/main/images/CC2530_FLOWER_SPRUT.jpg"/>
 <br><br>
 </div>
 
